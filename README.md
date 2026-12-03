@@ -1,2 +1,9 @@
-# ATmega328P-Learning
-This repo contains my bare-metal code for the ATmega328P's peripherals, written against the datasheet for the ATmega328P. Most things work, and where they don't (or where I deliberately cut precision) , it's noted in the folder's README.
+Bare-metal code for the ATmega328P, written directly against the datasheet. Every peripheral folder contains:
+
+Code — register-level driver code, no Arduino library calls
+Doc — peripheral explanation, AVR implementation notes, code walkthrough, and a bug log.
+
+These codes were dumped into a ATmega328P sitting on an Arduino UNO. 
+
+The entire code is written in Arduino IDE with bare metal register writes and organizing this code into configurable functions
+Currently porting the same structure — register-level drivers, per-peripheral docs, bug logs — to the STM32G474RE.
